@@ -23,11 +23,19 @@ code at the cabinet when its trial expires.
 
 ## Play
 
-Use either fire button to start. On Quest, grip the joystick with either
-hand, roll your wrist to steer, and pitch to change altitude. Fire with the
-other trigger. Release the joystick to pause and regrip within 60 seconds
-to resume. On desktop, use the arrow keys, Space to fire, and Esc to pause
-or resume. The idle screen alternates every 20 seconds between a demo and
+Press either cabinet **FIRE** button to start. On Quest, use either thumbstick
+to steer left or right. Push forward to descend one level or pull back to
+climb one level. Return the stick to center between altitude changes. If both
+sticks are moved, the first one keeps control until it returns to center.
+
+Squeeze either trigger or press either cabinet **FIRE** button to shoot.
+Press **A** or **X** to pause or resume, or **B** or **Y** to exit. Your avatar
+stays in place during the run and can move again when you finish or exit.
+
+On desktop, the arrow keys steer and change altitude. Space fires, Esc pauses
+or resumes, and Backspace exits.
+
+The idle screen alternates every 20 seconds between a demo and
 the top five scores. A completed run saves under your Altspace display name.
 
 ## Ship an update
